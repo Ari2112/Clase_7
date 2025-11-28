@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a59fc0;
+}
+
+form div.container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+form {
+    background-color: #e7bde9;
+    padding: 20px;
+    border-radius: 20px;
+}
